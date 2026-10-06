@@ -1,0 +1,9 @@
+package programmers.java.lv1;
+
+import java.util.Arrays;
+
+public class P12944_평균구하기 {
+    public double solution(int[] arr) {
+        return (double) Arrays.stream(arr).sum() / arr.length;
+    }
+}
